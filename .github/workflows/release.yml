@@ -32,6 +32,7 @@ jobs:
         with:
           go-version: '1.26'
 
+      # Stays on the oldest supported PHP: the published binary embeds a vendor/ that must run there.
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.4'
